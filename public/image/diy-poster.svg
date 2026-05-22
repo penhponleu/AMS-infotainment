@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-labelledby="title desc">
+  <title id="title">DIY Creative Poster</title>
+  <desc id="desc">Portrait placeholder for the DIY section.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ef" />
+      <stop offset="100%" stop-color="#fff1fb" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#bg)" />
+  <circle cx="224" cy="102" r="34" fill="#ffb454" opacity="0.85" />
+  <circle cx="88" cy="306" r="46" fill="#f56fb0" opacity="0.8" />
+  <path d="M70 150l68 60-50 70-68-60z" fill="#ffffff" stroke="#ffb454" stroke-width="8" />
+  <path d="M142 176l78 46-42 74-78-46z" fill="#ffffff" stroke="#f56fb0" stroke-width="8" />
+  <path d="M118 108l20 24 32-8-12 30 18 28-32-6-22 24-8-32-30-12 26-18z" fill="#7d55ff" opacity="0.85" />
+  <text x="28" y="56" fill="#8f5a32" font-family="Georgia, serif" font-size="18">AMS INFOTAINMENT</text>
+  <text x="28" y="86" fill="#c06b2e" font-family="Georgia, serif" font-size="12">DIY CREATIVE</text>
+  <text x="28" y="404" fill="#2a1938" font-family="Georgia, serif" font-size="34" font-weight="700">DIY</text>
+  <text x="28" y="436" fill="#2a1938" font-family="Georgia, serif" font-size="18">Paper craft and creative ideas</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "infotainment-homepage",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20 <24"
+  },
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('.next', { recursive: true, force: true })\"",
+    "cleanall": "node -e \"require('fs').rmSync('.next', { recursive: true, force: true }); require('fs').rmSync('.next-dev', { recursive: true, force: true })\"",
+    "cleandev": "node -e \"require('fs').rmSync('.next-dev', { recursive: true, force: true })\"",
+    "predev": "npm run cleandev",
+    "dev": "set NEXT_DIST_DIR=.next-dev&& next dev",
+    "prebuild": "npm run clean",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.30",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-slick": "^0.31.0",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.1.4"
+  }
+}

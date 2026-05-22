@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">AMS Promo Feature</title>
+  <desc id="desc">Landscape placeholder for promo and banner areas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7ebff" />
+      <stop offset="100%" stop-color="#f2f7ff" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#bg)" />
+  <circle cx="718" cy="180" r="110" fill="#86d44e" opacity="0.88" />
+  <circle cx="798" cy="438" r="74" fill="#ffc75b" opacity="0.8" />
+  <path d="M164 472c92-116 215-174 324-174 139 0 243 60 314 174H164z" fill="#1e4e95" opacity="0.92" />
+  <path d="M244 446c48-112 132-176 226-176 112 0 196 66 246 176H244z" fill="#ffffff" opacity="0.92" />
+  <text x="86" y="120" fill="#1e4e95" font-family="Georgia, serif" font-size="28">AMS INFOTAINMENT</text>
+  <text x="86" y="164" fill="#6084be" font-family="Georgia, serif" font-size="16">PROMO FEATURE</text>
+  <text x="86" y="520" fill="#16315d" font-family="Georgia, serif" font-size="58" font-weight="700">Image Coming Soon</text>
+  <text x="86" y="570" fill="#476287" font-family="Georgia, serif" font-size="24">Stable local fallback for blocked remote assets</text>
+</svg>

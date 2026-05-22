@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-labelledby="title desc">
+  <title id="title">One Minute Wellness</title>
+  <desc id="desc">Portrait placeholder for the One Minute Wellness section.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#eef4ea" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#bg)" />
+  <circle cx="93" cy="228" r="42" fill="#9fd226" opacity="0.95" />
+  <circle cx="146" cy="108" r="26" fill="#f0c8c6" />
+  <rect x="126" y="136" width="40" height="112" rx="18" fill="#f38abd" />
+  <rect x="103" y="148" width="22" height="98" rx="11" fill="#f38abd" />
+  <rect x="167" y="148" width="22" height="98" rx="11" fill="#f38abd" />
+  <rect x="118" y="248" width="22" height="108" rx="11" fill="#1f2430" />
+  <rect x="152" y="248" width="22" height="108" rx="11" fill="#1f2430" />
+  <ellipse cx="150" cy="368" rx="72" ry="26" fill="#d9dee8" />
+  <text x="28" y="54" fill="#667085" font-family="Georgia, serif" font-size="18">AMS INFOTAINMENT</text>
+  <text x="28" y="82" fill="#98a2b3" font-family="Georgia, serif" font-size="12">ONE MINUTE WELLNESS</text>
+  <text x="28" y="408" fill="#0f1728" font-family="Georgia, serif" font-size="28" font-weight="700">One Minute</text>
+  <text x="28" y="438" fill="#0f1728" font-family="Georgia, serif" font-size="28" font-weight="700">Wellness</text>
+</svg>
